@@ -19,7 +19,7 @@
     "@babel/plugin-transform-runtime": "^7.7.6",
     "@babel/preset-env": "^7.7.5",
     "@babel/register": "^7.7.4",
-    "@babel/runtime": "^7.9.6",
+    "@babel/runtime": "^7.28.4",
     "client-sessions": "^0.8.0",
     "cross-env": "^7.0.3",
     "jest": "^25.5.4",
@@ -38,10 +38,10 @@
   "dependencies": {
     "@adyen/api-library": "^5.0.1",
     "@babel/plugin-transform-classes": "^7.9.5",
-    "axios": "^0.19.2",
-    "body-parser": "^1.19.0",
+    "axios": "^1.12.0",
+    "body-parser": "^1.20.3",
     "cors": "^2.8.5",
-    "express": "^4.17.1",
+    "express": "^4.20.0",
     "medusa-core-utils": "^1.1.39"
   },
   "gitHead": "81a7ff73d012fda722f6e9ef0bd9ba0232d37808",
