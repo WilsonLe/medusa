@@ -10,7 +10,7 @@
     "dist"
   ],
   "dependencies": {
-    "@babel/runtime": "^7.12.5",
+    "@babel/runtime": "^7.28.6",
     "chokidar": "^3.5.3",
     "configstore": "^5.0.1",
     "del": "^6.0.0",
@@ -20,7 +20,7 @@
     "got": "^11.8.6",
     "is-absolute": "^1.0.0",
     "jest": "^25.5.4",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "signal-exit": "^3.0.7",
     "verdaccio": "^4.10.0",
     "yargs": "^15.4.1"
