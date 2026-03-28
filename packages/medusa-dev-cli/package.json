@@ -10,7 +10,7 @@
     "dist"
   ],
   "dependencies": {
-    "@babel/runtime": "^7.12.5",
+    "@babel/runtime": "^7.28.4",
     "chokidar": "^3.5.3",
     "configstore": "^5.0.1",
     "del": "^6.0.0",
